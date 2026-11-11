@@ -1,4 +1,5 @@
 import './profesores.css'
+import image from '../../assets/img-prof/images-user.jpg'
 
 export function Profesores() {
     return (
@@ -8,11 +9,10 @@ export function Profesores() {
                 <h2>Nuestro Equipo Docente</h2>
                 <p>Músicos apasionados y titulados dedicados a guiarte en tu aprendizaje</p>
                 </div>
-                
                 <div className="profesores-grid">
                 <div className="profesor-card">
                     <div className="profesor-img-wrapper">
-                    <img src="URL_FOTO_PROFESOR_1.jpg" alt="Nombre del Profesor" className="profesor-img"/>
+                    <img src={image} alt="Nombre del Profesor" className="profesor-img"/>
                     </div>
                     <div className="profesor-info">
                     <span className="profesor-especialidad">Piano & ABRSM</span>
@@ -23,7 +23,7 @@ export function Profesores() {
 
                 <div className="profesor-card">
                     <div className="profesor-img-wrapper">
-                    <img src="URL_FOTO_PROFESOR_2.jpg" alt="Nombre del Profesor" className="profesor-img"/>
+                    <img src={image} alt="Nombre del Profesor" className="profesor-img"/>
                     </div>
                     <div className="profesor-info">
                     <span className="profesor-especialidad">Guitarra & Lenguaje Musical</span>
@@ -34,7 +34,7 @@ export function Profesores() {
 
                 <div className="profesor-card">
                     <div className="profesor-img-wrapper">
-                    <img src="URL_FOTO_PROFESOR_3.jpg" alt="Nombre del Profesor" className="profesor-img"/>
+                    <img src={image} alt="Nombre del Profesor" className="profesor-img"/>
                     </div>
                     <div className="profesor-info">
                     <span className="profesor-especialidad">Batería & Percusión</span>
@@ -45,7 +45,7 @@ export function Profesores() {
 
                 <div className="profesor-card">
                     <div className="profesor-img-wrapper">
-                    <img src="URL_FOTO_PROFESOR_4.jpg" alt="Nombre del Profesor" className="profesor-img"/>
+                    <img src={image} alt="Nombre del Profesor" className="profesor-img"/>
                     </div>
                     <div className="profesor-info">
                     <span className="profesor-especialidad">Canto & Técnica Vocal</span>
@@ -56,7 +56,7 @@ export function Profesores() {
 
                 <div className="profesor-card">
                     <div className="profesor-img-wrapper">
-                    <img src="URL_FOTO_PROFESOR_5.jpg" alt="Nombre del Profesor" className="profesor-img"/>
+                    <img src={image} alt="Nombre del Profesor" className="profesor-img"/>
                     </div>
                     <div className="profesor-info">
                     <span className="profesor-especialidad">Viento Madera & Iniciación</span>

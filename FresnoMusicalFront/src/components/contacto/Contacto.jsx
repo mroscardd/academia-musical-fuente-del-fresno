@@ -26,7 +26,7 @@ export function Contacto() {
                         <div className="contact-icon">📞</div>
                         <div>
                         <strong>Teléfono / WhatsApp</strong>
-                        <p><a href="tel:+34600000000">+34 676 679 425</a></p>
+                        <p><a href="tel:+34676679425">+34 676 679 425</a></p>
                         </div>
                     </div>
 
@@ -34,7 +34,7 @@ export function Contacto() {
                         <div className="contact-icon">✉️</div>
                         <div>
                         <strong>Correo Electrónico</strong>
-                        <p><a href="mailto:info@escuelademusicafuentedelfresno.com">info@escuelademusicafuentedelfresno.com</a></p>
+                        <p><a href="mailto:info@escuelademusicafuentedelfresno.com">musicafuentedelfresno@email.com</a></p>
                         </div>
                     </div>
 
