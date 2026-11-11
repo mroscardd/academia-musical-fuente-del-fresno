@@ -1,3 +1,5 @@
+import './profesores.css'
+
 export function Profesores() {
     return (
        <section id="profesores" className="profesores-section">

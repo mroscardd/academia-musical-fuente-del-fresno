@@ -1,3 +1,5 @@
+import './contacto.css'
+
 export function Contacto() {
     return (
         <section id="contacto" className="ubicacion-section">

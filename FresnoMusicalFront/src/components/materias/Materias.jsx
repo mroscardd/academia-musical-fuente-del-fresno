@@ -1,3 +1,5 @@
+import './materias.css'
+
 export function Materias() {
     return (
         <section id="materias" className="materias-section">

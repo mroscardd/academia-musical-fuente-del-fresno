@@ -1,3 +1,5 @@
+import './formulario.css'
+
 export function Formulario() {
     return (
         <section id="formulario" className="contacto-section">

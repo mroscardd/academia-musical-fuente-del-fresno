@@ -1,0 +1,121 @@
+/* ==========================================
+   SECCIÓN FORMULARIO 
+   ========================================== */
+.contacto-section {
+  padding: 80px 24px;
+  background-color: var(--color-light);
+}
+
+.contacto-card {
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--color-card-bg);
+  padding: 56px 40px;
+  border-radius: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: var(--shadow-subtle);
+  transition: var(--transition-smooth);
+}
+
+.contacto-card:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(212, 175, 55, 0.2);
+}
+
+.contacto-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.contacto-header h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.5rem);
+  color: var(--color-dark);
+  margin-top: 10px;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+
+.contacto-header p {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.form-group-line {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.form-group label {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-dark);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8e5;
+  background-color: #fcfcfb;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--color-text);
+  outline: none;
+  transition: var(--transition-smooth);
+  box-sizing: border-box;
+}
+
+.form-group input::placeholder {
+  color: #a0aab0;
+}
+
+/* Efecto al seleccionar/escribir en los campos */
+.form-group input:focus {
+  border-color: var(--color-primary);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.12);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 16px;
+  margin-top: 8px;
+  gap: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-submit svg {
+  transition: transform 0.3s ease;
+}
+
+.btn-submit:hover svg {
+  transform: translateX(3px) translateY(-3px);
+}
+
+@media (max-width: 576px) {
+  .contacto-card {
+    padding: 40px 24px;
+  }
+}

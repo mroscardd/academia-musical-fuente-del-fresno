@@ -1,3 +1,5 @@
+import './navbar.css'
+
 export function NavBar() {
     return (
         <header className="main-header" id="navbar">

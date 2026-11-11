@@ -1,0 +1,77 @@
+/* ==========================================
+   3. ABRSM BANNER 
+   ========================================== */
+.abrsm-banner {
+  background-color: var(--color-dark);
+  color: #ffffff;
+  padding: 80px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.abrsm-banner::after {
+  content: '';
+  position: absolute;
+  right: -10%;
+  bottom: -50%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(151, 149, 143, 0.1) 0%, transparent 70%);
+  z-index: 1;
+}
+
+.abrsm-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 2;
+}
+
+.abrsm-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: rgba(212, 175, 55, 0.15);
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.abrsm-text h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.6rem);
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.abrsm-text p {
+  color: #b5bcba;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 50px;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25);
+}
