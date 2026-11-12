@@ -4,8 +4,9 @@
 .main-footer {
   background-color: var(--color-dark);
   color: #a0aab0;
-  padding: 80px 24px 30px;
+  padding: 30px 24px 30px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
+
 }
 
 .footer-top {
@@ -25,6 +26,7 @@
     grid-column: span 2;
   }
 }
+
 
 .footer-brand h3 {
   font-family: var(--font-serif);

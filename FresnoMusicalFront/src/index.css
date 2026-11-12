@@ -17,11 +17,14 @@
   --color-text-muted: #6b7570;
   
   --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smoother: all 1s cubic-bezier(0.3, 1, 0.5 , 1);
   --shadow-subtle: 0 10px 30px -10px rgba(15, 20, 18, 0.05);
   --shadow-hover: 0 20px 40px -15px rgba(212, 175, 55, 0.15);
 }
 
-
+*{
+  margin: 0;
+}
 
 html {
   scroll-behavior: smooth;

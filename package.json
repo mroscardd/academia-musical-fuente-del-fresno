@@ -1,0 +1,23 @@
+{
+  "name": "fresno-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": ["FresnoMusicalFront"],
+  "scripts": {
+    "front": "npm run dev --workspace=FresnoMusicalFront",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mroscardd/academia-musical-fuente-del-fresno.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mroscardd/academia-musical-fuente-del-fresno/issues"
+  },
+  "homepage": "https://github.com/mroscardd/academia-musical-fuente-del-fresno#readme"
+}
