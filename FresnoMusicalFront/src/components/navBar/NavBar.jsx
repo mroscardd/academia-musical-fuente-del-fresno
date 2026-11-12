@@ -62,7 +62,9 @@ export function NavBar() {
                     <li><a href="#materias">Materias</a></li>
                     <li><a href="#profesores">Profesores</a></li>
                     <li><a href="#abrsm">Titulación oficial</a></li>
-                    <li><a href="#contacto" className="btn-nav">Contacto</a></li>
+                    <div className="cont-btn">
+                        <li><a href="#contacto" className="btn-nav">Contacto</a></li>
+                    </div>
                 </ul>
                 </nav>
             </div>
