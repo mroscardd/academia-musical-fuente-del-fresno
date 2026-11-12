@@ -50,12 +50,14 @@
   position: relative;
   margin-left: 5px;
   margin-right: -5px;
+  height: 50px;
   z-index: 5;
   
 }
 
 .logo2 {
   animation: logo-deslizar 1.2s ease-out ;
+  height: 50px;
 }
 
 @keyframes logo-deslizar {
@@ -68,6 +70,15 @@
     opacity: 1;
   }
 }
+
+.hamburguer-btn{
+  background-color: rgb(128, 128, 128, 0.3);
+  border: none ;
+  border-radius: 5px;
+  cursor: pointer;
+  display: none
+}
+
 
 
 .nav-links {
@@ -111,11 +122,73 @@
 
 @media (max-width: 768px) {
   .nav-links {
-    gap: 16px;
+    display: none; 
   }
-  .nav-links a:not(.btn-nav) {
-    display: none; /* Temporal */
+  
+  .main-header.scrolled {
+    padding: 10px 0;
   }
+  .hamburguer-btn{
+    display: block
+  }
+  .logo1 {
+    height: 46px;
+  }
+  .logo2 {
+    height: 46px;
+  }
+
+  .container-mobile {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: rgba(15, 20, 18, 0.85);
+    backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border-bottom-right-radius: 3px;
+    padding: 50px;
+    gap: 2.5rem;
+    top: 70px;
+    left: 0;
+    animation: menu-desplegable 0.3s cubic-bezier(0.445, 0.05, 0.55, 0.95)
+    
+  }
+
+  @keyframes menu-desplegable {
+  0% {
+    transform: translateX(-200px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0px);
+    opacity: 1;
+  }
+}
+
+  .nav-links a {
+    font-size: 1.2rem;
+  }
+
+
+  .btn-nav {
+    background-color: var(--color-primary);
+    color: var(--color-dark) !important;
+    width: 4rem;
+    align-self: center;
+    border-radius: 10px;
+    margin-inline: 20px;
+    margin-top: 20px
+  }
+
+  .btn-nav:hover {
+    background-color: var(--color-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+  }  
+
 }
 
 @media (max-width: 450px) {

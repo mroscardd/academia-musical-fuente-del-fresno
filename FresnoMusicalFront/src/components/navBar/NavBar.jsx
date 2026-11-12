@@ -7,6 +7,7 @@ import { useState, useEffect } from 'react'
 export function NavBar() {
 
     const [isScrolled, setIsScrolled] = useState(false)
+    const [isVisible, setIsVisible] = useState(false)
 
     useEffect(()=> {
         const handleScroll = () => {
@@ -23,21 +24,41 @@ export function NavBar() {
         }
 
         }, [])
+
+
+        const toggleVisible = (e) => {
+            e.preventDefault()
+            setIsVisible(prev => !prev)
+        }
     
 
     return (
-        <header className={isScrolled? 'main-header scrolled' : 'main-header'} id="navbar">
+        <header className={isScrolled || isVisible? 'main-header scrolled' : 'main-header'} id="navbar">
             <div className="container navbar-container">
                 <a href="#" className="logo">
                     <div className="logo-container">
-                        <img className="logo1"src={logo1} alt="logotipo academia fuente del fresno" style={{height:"50px"}}/>
-                        <div class="logo2-wrapper">
-                            <img className="logo2" src={logo2} alt="logotipo academia fuente del fresno" style={{height:"50px"}}/>
+                        <img className="logo1"src={logo1} alt="logotipo academia fuente del fresno" />
+                        <div className="logo2-wrapper">
+                            <img className="logo2" src={logo2} alt="logotipo academia fuente del fresno" />
                         </div>
                     </div>
                 </a>
                 <nav className="nav-menu">
-                <ul className="nav-links">
+                <button type="button" className="hamburguer-btn" onClick={toggleVisible}>
+                    <svg aria-hidden="true" fill="none" focusable="false" height="45" viewBox="0 0 20 18" width="40" 
+                         className="harburguer-svg">
+                        <path d="M3.75 14.5a.728.728 0 01-.534-.214.72.72 0 01-.216-.532c0-.21.072-.39.216-.535A.72.72 
+                        0 013.75 13h12.5c.212 0 .39.072.534.214a.72.72 0 01.216.532c0 .21-.072.39-.216.535a.72.72 
+                        0 01-.534.219H3.75zm0-3.75a.728.728 0 01-.534-.214.72.72 0 01-.216-.532c0-.21.072-.39.216-.535a.72.72 
+                        0 01.534-.219h12.5c.212 0 .39.071.534.214a.72.72 0 01.216.532c0 
+                        .21-.072.39-.216.535a.72.72 0 01-.534.219H3.75zm0-3.75a.728.728 
+                        0 01-.534-.214A.72.72 0 013 6.254c0-.21.072-.39.216-.535A.72.72 
+                        0 013.75 5.5h12.5c.212 0 .39.071.534.214a.72.72 0 01.216.532c0 .21-.072.39-.216.535A.72.72 0 
+                        0116.25 7H3.75z" fill="rgb(182, 178, 178, 0.5)">
+                    </path>
+                    </svg>
+                </button> 
+                <ul className={isVisible? 'container-mobile nav-links' : 'nav-links'}>
                     <li><a href="#materias">Materias</a></li>
                     <li><a href="#profesores">Profesores</a></li>
                     <li><a href="#abrsm">Titulación oficial</a></li>
