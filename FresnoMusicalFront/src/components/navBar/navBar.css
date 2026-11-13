@@ -7,21 +7,23 @@
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 1000;
+  z-index: 1020;
   background-color: transparent;
   transition: var(--transition-smoother);
   padding: 20px 0;
 }
 
+
+
 /* Scroll */
 .main-header.scrolled {
   background-color: rgba(15, 20, 18, 0.85);
   backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   padding: 14px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
+
 
 .navbar-container {
   display: flex;
@@ -72,11 +74,13 @@
 }
 
 .hamburguer-btn{
+  position: relative;
   background-color: rgb(128, 128, 128, 0.3);
   border: none ;
   border-radius: 5px;
   cursor: pointer;
-  display: none
+  display: none;
+  z-index: 1001;
 }
 
 
@@ -142,34 +146,32 @@
     position: fixed;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    background-color: rgba(15, 20, 18, 0.85);
-    backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-    border-bottom-right-radius: 3px;
-    padding: 50px;
-    gap: 2.5rem;
-    top: 70px;
-    left: 0;
-    animation: menu-desplegable 0.3s cubic-bezier(0.445, 0.05, 0.55, 0.95)
-    
+    background-color: rgb(28, 30, 29);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-bottom-left-radius: 2px;
+    top: 0px;
+    right: 0px;
+    width: 100%;
+    padding-top: 90px;
+    transition: var(--transition-smooth);
   }
 
-  @keyframes menu-desplegable {
-  0% {
-    transform: translateX(-200px);
-    opacity: 0;
+  .nav-unmount {
+    right: -100%
   }
-  100% {
-    transform: translateX(0px);
-    opacity: 1;
-  }
-}
+
 
   .nav-links a {
     font-size: 1.2rem;
+  }
+
+  .container-mobile li {
+    padding: 10px;
+
+  }
+
+  .cont-btn {
+    margin-bottom: 30px;
   }
 
 
@@ -183,9 +185,7 @@
 
   }
 
-  .cont-btn {
-    margin-top: 30px;;
-  }
+
 
   .btn-nav:hover {
     background-color: var(--color-primary-hover);

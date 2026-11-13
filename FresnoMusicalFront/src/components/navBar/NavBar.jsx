@@ -17,6 +17,7 @@ export function NavBar() {
                 setIsScrolled(false)
             }
         }
+      
         window.addEventListener('scroll', handleScroll)
         
         return () => {
@@ -25,17 +26,56 @@ export function NavBar() {
 
         }, [])
 
+    useEffect(()=> {
+        const handleWidth = () => {
+            if(window.innerWidth > 768) {
+                setIsVisible(false)
+                
+            } 
+        }
+        window.addEventListener('resize', handleWidth)
+            return () => {
+                window.removeEventListener('resize', handleWidth)
+            }
+        }, [])
+
+    useEffect(()=> {
+
+        const handleClick = (e) => {
+            const navMobile = document.querySelector(".container-mobile")
+            const btn = document.querySelector(".hamburguer-btn")
+            const clickedNav = navMobile.contains(e.target)
+            const clickedBtn = btn.contains(e.target)
+    
+            if (!clickedNav && isVisible && !clickedBtn) {
+                setIsVisible(false)
+            }  
+        }
+        
+        window.addEventListener('click', handleClick)
+        return () => {
+            window.removeEventListener('click', handleClick)
+        }
+
+        }, [isVisible])
+
+ 
+
 
         const toggleVisible = (e) => {
             e.preventDefault()
             setIsVisible(prev => !prev)
+        }
+
+        const resetHamburger = (e) => {
+                setIsVisible(false)
         }
     
 
     return (
         <header className={isScrolled || isVisible? 'main-header scrolled' : 'main-header'} id="navbar">
             <div className="container navbar-container">
-                <a href="#" className="logo">
+                <a href="/" className="logo">
                     <div className="logo-container">
                         <img className="logo1"src={logo1} alt="logotipo academia fuente del fresno" />
                         <div className="logo2-wrapper">
@@ -58,12 +98,12 @@ export function NavBar() {
                     </path>
                     </svg>
                 </button> 
-                <ul className={isVisible? 'container-mobile nav-links' : 'nav-links'}>
-                    <li><a href="#materias">Materias</a></li>
-                    <li><a href="#profesores">Profesores</a></li>
-                    <li><a href="#abrsm">Titulación oficial</a></li>
+                <ul className={isVisible? 'container-mobile nav-links' : 'nav-links container-mobile nav-unmount'}>
+                    <li><a href="#materias" onClick={resetHamburger}>Materias</a></li>
+                    <li><a href="#profesores" onClick={resetHamburger}>Profesores</a></li>
+                    <li><a href="#abrsm" onClick={resetHamburger}>Titulación oficial</a></li>
                     <div className="cont-btn">
-                        <li><a href="#contacto" className="btn-nav">Contacto</a></li>
+                        <li><a href="#contacto" className="btn-nav" onClick={resetHamburger}>Contacto</a></li>
                     </div>
                 </ul>
                 </nav>
