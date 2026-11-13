@@ -84,7 +84,7 @@ export function NavBar() {
                     </div>
                 </a>
                 <nav className="nav-menu">
-                <button type="button" className="hamburguer-btn" onClick={toggleVisible}>
+                <button type="button" className={`hamburguer-btn ${isVisible? "hamburguer-scale": "" }`} onClick={toggleVisible}>
                     <svg aria-hidden="true" fill="none" focusable="false" height="45" viewBox="0 0 20 18" width="40" 
                          className="harburguer-svg">
                         <path d="M3.75 14.5a.728.728 0 01-.534-.214.72.72 0 01-.216-.532c0-.21.072-.39.216-.535A.72.72 
@@ -98,14 +98,25 @@ export function NavBar() {
                     </path>
                     </svg>
                 </button> 
-                <ul className={isVisible? 'container-mobile nav-links' : 'nav-links container-mobile nav-unmount'}>
-                    <li><a href="#materias" onClick={resetHamburger}>Materias</a></li>
-                    <li><a href="#profesores" onClick={resetHamburger}>Profesores</a></li>
-                    <li><a href="#abrsm" onClick={resetHamburger}>Titulación oficial</a></li>
-                    <div className="cont-btn">
-                        <li><a href="#contacto" className="btn-nav" onClick={resetHamburger}>Contacto</a></li>
-                    </div>
-                </ul>
+                <div>
+                    <button type="button" className={`close-btn ${isVisible? "close-btn-scale": "" }`} onClick={toggleVisible}>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" id="Close-Circle--Streamline-Solar" height="24" width="24">
+                        <style>fill="none"</style>
+                        <g id="Line Duotone/Essentional UI/Close Circle">
+                            <path id="Vector" stroke="#948f8f" d="M12 22c5.5228 0 10 -4.4772 10 -10 0 -5.52285 -4.4772 -10 -10 -10C6.47715 2 2 6.47715 2 12c0 5.5228 4.47715 10 10 10Z" strokeWidth="1.5"></path>
+                            <path id="Vector_2" stroke="#ececec" strokeLinecap="round" d="M14.5 9.50002 9.50002 14.5M9.5 9.5l5 4.9999" strokeWidth="1.5"></path>
+                        </g>
+                    </svg>
+                    </button>
+                    <ul className={isVisible? 'container-mobile nav-links' : 'nav-links container-mobile nav-unmount'}>
+                        <li><a href="#materias" onClick={resetHamburger}>Materias</a></li>
+                        <li><a href="#profesores" onClick={resetHamburger}>Profesores</a></li>
+                        <li><a href="#abrsm" onClick={resetHamburger}>Titulación oficial</a></li>
+                        <div className="cont-btn">
+                            <li><a href="#contacto" className="btn-nav" onClick={resetHamburger}>Contacto</a></li>
+                        </div>
+                    </ul>
+                </div>
                 </nav>
             </div>
         </header>
