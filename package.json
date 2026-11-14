@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "workspaces": ["FresnoMusicalFront"],
+  "workspaces": ["FresnoMusicalFront", "FresnoMusicalBack"],
   "scripts": {
+    "back": "npm run dev --workspace=FresnoMusicalBack",
     "front": "npm run dev --workspace=FresnoMusicalFront",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
