@@ -34,7 +34,7 @@ export function Contacto() {
                         <div className="contact-icon">✉️</div>
                         <div>
                         <strong>Correo Electrónico</strong>
-                        <p><a href="mailto:info@escuelademusicafuentedelfresno.com">musicafuentedelfresno@email.com</a></p>
+                        <p><a href="mailto:musicafuentedelfresno@email.com">musicafuentedelfresno@gmail.com</a></p>
                         </div>
                     </div>
 
