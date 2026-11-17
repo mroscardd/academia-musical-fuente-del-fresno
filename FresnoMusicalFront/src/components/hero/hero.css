@@ -4,66 +4,172 @@
 .hero-section {
   position: relative;
   height: 95vh;
-  min-height: 650px;
-  background-image: url('../../assets/heroBackGround/4fce4452-1eb2-48a2-980a-12c66f4a50f8.jpg');
-  background-size: cover;
-  background-position: center;
+  min-height: 700px;
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
   color: #ffffff;
-  padding: 0 24px;
+  padding: 0 40px;
   overflow: hidden;
 }
+
+
+.hero-media-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(18, 20, 19, 0.9), rgba(18, 26, 23, 0.75));
-  backdrop-filter: blur(2px);
+  background: linear-gradient(135deg, rgba(55, 55, 55, 0.9), rgba(18, 26, 23, 0.8));
+  opacity: 0.5;
+  backdrop-filter: blur(5px);
+  z-index: 1;
 }
 
-.hero-content {
+.hero-overlay-2 {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 1));
+  z-index: 1;
+}
+
+.hero-video-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.90);
+}
+
+
+.hero-container {
   position: relative;
   z-index: 2;
-  max-width: 850px;
+  max-width: 1200px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
 }
 
-.hero-tag {
+/* Columna Izquierda */
+.hero-left .hero-tag {
   display: inline-block;
   font-family: var(--font-sans);
   text-transform: uppercase;
-  letter-spacing: 3px;
-  margin-bottom: 24px;
-  color: var(--color-primary);
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  color: var(--color-primary, #d4af37); 
   font-weight: 600;
-  padding: 6px 16px;
+  font-size: 0.8rem;
+  padding: 6px 14px;
   background: rgba(212, 175, 55, 0.1);
-  border: 1px solid rgba(212, 175, 55, 0.2);
+  border: 1px solid rgba(212, 175, 55, 0.25);
   border-radius: 50px;
 }
 
-.hero-content h1 {
-  font-size: clamp(2.8rem, 6vw, 4.5rem);
+.hero-left h1 {
+  font-size: clamp(2.5rem, 4.5vw, 3.8rem);
   font-family: var(--font-serif);
-  line-height: 1.08;
-  margin-bottom: 24px;
+  line-height: 1.1;
+  margin-bottom: 20px;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  margin-bottom: 40px;
 }
 
-.hero-content p {
-  font-size: clamp(1.05rem, 2vw, 1.25rem);
-  margin-bottom: 40px;
+.hero-left p {
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  margin-bottom: 30px;
   color: #d1d5d3;
   font-weight: 300;
   line-height: 1.6;
 }
 
-.hero-buttons {
+/* Columna Derecha (Tarjetas flotantes translúcidas) */
+.hero-right {
   display: flex;
-  gap: 16px;
-  justify-content: center;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-card {
+  background: rgba(28, 34, 31, 0.65);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  backdrop-filter: blur(8px);
+  padding: 22px 24px;
+  border-radius: 20px;
+  opacity: 0; 
+  animation: slideInCard 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+
+}
+
+@keyframes slideInCard {
+  0% {
+    opacity: 0;
+    transform: translateX(30px); /* Empiezan desplazadas a la derecha */
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0); /* Llegan a su posición original */
+  }
+}
+
+.hero-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary, #d4af37);
+}
+
+.hero-card h3 {
+  font-size: 1.4rem;
+  font-family: var(--font-serif);
+  color: var(--color-primary, #d4af37);
+  margin-bottom: 6px;
+  font-weight: 600;
+  animation: heroCard 1.2s ease-out
+}
+
+.hero-card p {
+  font-size: 0.92rem;
+  color: #c5cbc8;
+  margin: 0;
+  line-height: 1.5;
+  font-weight: 300;
+  animation: heroCard 5s ease-out
+}
+
+@keyframes heroCard {
+  0% {
+   
+    opacity: 0;
+  }
+  100% {
+
+    opacity: 1;
+  }
+}
+
+
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .hero-section {
+    height: auto;
+    padding: 80px 20px;
+  }
+
+  .hero-left .hero-tag{
+    margin-top: 100px;
+  }
+
 }

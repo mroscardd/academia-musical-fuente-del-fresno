@@ -1,4 +1,4 @@
-import { createFormSchema } from '../schemes/formSceme.js'
+import { createFormSchema } from '../schemes/formScheme.js'
 import { z } from 'zod'
 import { Resend } from 'resend';
 
@@ -14,7 +14,7 @@ export class FormController {
             })
         }
         const { fullName, phone, message } = result.data
-        const resend = new Resend(process.env.ResendApiKey);
+        const resend = new Resend(process.env.RESEND_API_KEY);
 
         const { data, error } = await resend.emails.send({
         from: 'onboarding@resend.dev',
@@ -29,7 +29,7 @@ export class FormController {
         });
 
         if (error) {
-        return res.status(500).json({ error: "Error al enviar el correo", details: error });
+            return res.status(500).json({ error: "Error al enviar el correo", details: error });
         }
 
         return res.status(200).json({ 
@@ -40,6 +40,7 @@ export class FormController {
 
         } catch (error) {
             console.log(error)
+            return res.status(500).json({ error: "Problema interno del servidor" })
         }
     }
 }

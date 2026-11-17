@@ -3,9 +3,12 @@
 /* ==========================================
    VARIABLES Y CONFIGURACIÓN GLOBAL
    ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
 :root {
-  --font-serif: system-ui, 'Inter', serif;
-  --font-sans: 'Playfair Display', system-ui, -apple-system, sans-serif;
+  /* Ambas variables usan ahora una fuente moderna y geométrica de alta legibilidad */
+  --font-serif: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   
   --color-dark: #0f1412;
   --color-dark-subtle: #18201c;
@@ -17,10 +20,12 @@
   --color-text-muted: #6b7570;
   
   --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-smoother: all 1s cubic-bezier(0.3, 1, 0.5 , 1);
+  --transition-smoother: all 1s cubic-bezier(0.3, 1, 0.5, 1);
   --shadow-subtle: 0 10px 30px -10px rgba(15, 20, 18, 0.05);
   --shadow-hover: 0 20px 40px -15px rgba(212, 175, 55, 0.15);
 }
+
+
 
 *{
   margin: 0;
@@ -28,6 +33,27 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+
+body, p, span, a, li {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+
+.hero-card p, p.small, .hero-content p {
+  font-size: 1rem; 
+  line-height: 1.6;
+  font-weight: 300; 
+  color: #d1d5d3;
 }
 
 /* Botones genéricos */

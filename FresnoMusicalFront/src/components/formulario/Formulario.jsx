@@ -1,6 +1,60 @@
 import './formulario.css'
+import { useState } from 'react'
+
+const env = import.meta.env
+const url =  `${env.VITE_URL}/form`
+
 
 export function Formulario() {
+    const [formData, setFormData] = useState({
+        fullName: '',
+        phone: '',
+        message: ''
+    })
+    const [feedback, setFeedback] = useState('')
+
+    const handleSubmit = (e) => {
+        e.preventDefault()
+        fetch(url, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify(formData)
+        })
+        .then(async response => { 
+            const data = await response.json()
+            return {
+            status: response.status,
+            data: data
+            }
+        })
+        .then(({ status,  data }) => {
+
+            if (status === 400) {
+                setFeedback("Datos de entrada no válidos")
+            } else if (status === 500) {
+                setFeedback("Ha habido un problema al enviar la solicitud")
+            } else if (data.success) {
+                setFeedback(data.message)
+                setFormData({
+                    fullName: '',
+                    phone: '',
+                    message: ''
+                })
+                console.log(feedback)
+            } 
+
+        })
+        .catch(error => {
+            console.error("Error de red o parseo:", error)
+            setFeedback("Problema interno")
+            setTimeout(() => {
+                        setFeedback('')
+                     }, 3000) 
+        })
+
+
+    }
+
     return (
         <section id="formulario" className="contacto-section">
             <div className="container">
@@ -11,14 +65,16 @@ export function Formulario() {
                     <p>Déjanos tus datos y resolveremos todas tus dudas sobre clases, horarios y matrículas sin compromiso.</p>
                 </div>
 
-                <form className="contacto-form" id="contactForm">
+                <form className="contacto-form" id="contactForm" onSubmit={handleSubmit}>
                     <div className="form-group-line">
                         <div className="form-group">
                         <label htmlFor="nombre">Nombre completo</label>
                         <input 
                             type="text" 
                             id="nombre" 
-                            name="nombre" 
+                            name="nombre"
+                            value={formData.fullName} 
+                            onChange={(e) => setFormData({...formData, fullName: e.target.value})}
                             placeholder="Ej. Ana García" 
                             required 
                         />
@@ -30,6 +86,8 @@ export function Formulario() {
                             type="text" 
                             id="asunto" 
                             name="asunto" 
+                            value={formData.phone}
+                            onChange={(e) => setFormData({...formData, phone: e.target.value})}
                             placeholder="Ej. 600 000 000" 
                             required 
                         />
@@ -41,6 +99,8 @@ export function Formulario() {
                         type="text" 
                         id="asunto" 
                         name="asunto" 
+                        value={formData.message}
+                        onChange={(e) => setFormData({...formData, message: e.target.value})}
                         placeholder="Ej. Información sobre clases de piano para niños" 
                         required 
                     />

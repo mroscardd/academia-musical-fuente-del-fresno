@@ -1,6 +1,6 @@
 import './navBar.css'
-import logo1 from '../../assets/logo/logo-escuela-part1.png'
-import logo2 from '../../assets/logo/logo-escuela-part2.png'
+import logo1 from '../../assets/logo/fresno-logo-left.png'
+import logo2 from '../../assets/logo/fresno-logo-right.png'
 import { useState, useEffect } from 'react'
 
 
