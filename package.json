@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "workspaces": ["FresnoMusicalFront", "FresnoMusicalBack"],
+  "workspaces": [
+    "FresnoMusicalFront",
+    "FresnoMusicalBack"
+  ],
   "scripts": {
     "back": "npm run dev --workspace=FresnoMusicalBack",
     "front": "npm run dev --workspace=FresnoMusicalFront",
@@ -20,5 +23,8 @@
   "bugs": {
     "url": "https://github.com/mroscardd/academia-musical-fuente-del-fresno/issues"
   },
-  "homepage": "https://github.com/mroscardd/academia-musical-fuente-del-fresno#readme"
+  "homepage": "https://github.com/mroscardd/academia-musical-fuente-del-fresno#readme",
+  "dependencies": {
+    "react-router": "^8.5.1"
+  }
 }

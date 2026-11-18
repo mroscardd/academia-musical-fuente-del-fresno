@@ -1,13 +1,21 @@
 import './footer.css'
+import logo from '../../assets/logo/fresno-logo-right.png'
+import { Link, useNavigate } from 'react-router'
 
 export function Footer() {
+    const navigate = useNavigate()
+
+    const handleClick = (e, link) => {
+        window.scrollTo(0, 0)
+    }
+
     return (
         <footer className="main-footer">
             <div className="container">
                 <div className="footer-top">
                 
                 <div className="footer-col footer-brand">
-                    <h3>Escuela de Música Fuente del Fresno</h3>
+                    <img className="footer-logo" src={logo} alt="logo de la escuela" />
                     <p>Un espacio dedicado a la enseñanza musical de calidad para todas las edades y niveles en un entorno único.</p>
                 </div>
 
@@ -35,9 +43,9 @@ export function Footer() {
                 <div className="footer-bottom">
                 <p>&copy; 2026 Escuela de Música Fuente del Fresno. Todos los derechos reservados.</p>
                 <div className="legal-links">
-                    <a href="#">Aviso Legal</a>
-                    <a href="#">Política de Privacidad</a>
-                    <a href="#">Cookies</a>
+                    <Link to="/aviso-legal/" onClick={handleClick}>Aviso Legal</Link>
+                    <Link to="/politica-de-privacidad/" onClick={handleClick}>Política de Privacidad</Link>
+                    <Link to="/cookies/" onClick={handleClick}>Cookies</Link>
                 </div>
                 </div>
             </div>

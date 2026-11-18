@@ -28,12 +28,10 @@
 }
 
 
-.footer-brand h3 {
-  font-family: var(--font-serif);
-  font-size: 1.4rem;
-  color: #ffffff;
-  margin-bottom: 16px;
+.footer-logo {
+  height: 50px;
 }
+
 
 .footer-brand p {
   line-height: 1.7;
@@ -47,6 +45,7 @@
   text-transform: uppercase;
   letter-spacing: 1.5px;
   color: var(--color-primary);
+  margin-top: 15px;
   margin-bottom: 20px;
   font-weight: 600;
 }
