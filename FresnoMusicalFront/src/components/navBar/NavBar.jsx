@@ -109,6 +109,7 @@ export function NavBar() {
                     </svg>
                     </button>
                     <ul className={isVisible? 'container-mobile nav-links' : 'nav-links container-mobile nav-unmount'}>
+                        <li><a href="#nuestra-escuela" onClick={resetHamburger}>Conócenos</a></li>
                         <li><a href="#materias" onClick={resetHamburger}>Materias</a></li>
                         <li><a href="#profesores" onClick={resetHamburger}>Profesores</a></li>
                         <li><a href="#abrsm" onClick={resetHamburger}>Titulación oficial</a></li>
