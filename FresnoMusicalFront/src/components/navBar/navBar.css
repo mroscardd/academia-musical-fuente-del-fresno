@@ -40,6 +40,7 @@
   align-items: center;
   gap: 0.5rem;
   z-index: 10;
+
  
 }
 
@@ -137,7 +138,7 @@
   display: none
 }
 
-@media (max-width: 768px) {
+@media (max-width: 830px) {
   .nav-links {
     display: none; 
   }
