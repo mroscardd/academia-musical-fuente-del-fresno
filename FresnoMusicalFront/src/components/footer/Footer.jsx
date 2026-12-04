@@ -22,8 +22,10 @@ export function Footer() {
                 <div className="footer-col">
                     <h4>Navegación</h4>
                     <ul className="footer-links">
+                    <li><a href="#nuestra-escuela">Conócenos</a></li>
                     <li><a href="#materias">Materias</a></li>
                     <li><a href="#profesores">Profesores</a></li>
+                    <li><a href="#abrsm">Titulación oficial</a></li>
                     <li><a href="#contacto">Contacto</a></li>
                     </ul>
                 </div>
