@@ -1,5 +1,9 @@
 import { useEffect, useRef } from 'react';
 import './escuela.css';
+import ejemplo1 from '../../assets/img-escuela/ejemplo1.jpg'
+import ejemplo2 from '../../assets/img-escuela/ejemplo2.jpg'
+import ejemplo3 from '../../assets/img-escuela/ejemplo3.jpg'
+
 
 const SCHOOL_BLOCKS = [
   {
@@ -8,7 +12,7 @@ const SCHOOL_BLOCKS = [
     title: 'Iniciación desde los 4 años',
     description:
       'Los más pequeños descubren el ritmo, el oído y el movimiento a través del juego, la escucha activa y actividades participativas pensadas para despertar su curiosidad musical de forma natural y sin presiones.',
-    image: '/img/iniciacion-musical.jpg',
+    image: ejemplo1,
     alt: 'Sesión de iniciación musical infantil en la escuela',
     reversed: false,
   },
@@ -18,7 +22,7 @@ const SCHOOL_BLOCKS = [
     title: 'Instrumento a tu ritmo y ABRSM',
     description:
       'Trabajamos en horario de tarde con clases adaptadas a cada edad y nivel, tanto para quienes empiezan desde cero como para quienes desean preparar exámenes oficiales ABRSM con un itinerario claro y motivador.',
-    image: '/img/clases-instrumento.jpg',
+    image: ejemplo2,
     alt: 'Clase de instrumento y preparación ABRSM',
     reversed: true,
   },
@@ -28,7 +32,7 @@ const SCHOOL_BLOCKS = [
     title: 'Combos y música compartida',
     description:
       'La música cobra aún más sentido al compartirla. En los grupos combo los alumnos aprenden a escuchar, mantener el pulso común y construir repertorio juntos en un ambiente cercano y colaborativo.',
-    image: '/img/ensayo-combo.jpg',
+    image: ejemplo3,
     alt: 'Ensayo en grupo combo en la escuela',
     reversed: false,
   },
@@ -107,7 +111,7 @@ useEffect(() => {
                 }}
                 className="school-row-content"
               >
-                <span className="school-row-step">{block.step}</span>
+                
                 <h3>{block.title}</h3>
                 <p >{block.description}</p>
               </div>
@@ -118,7 +122,6 @@ useEffect(() => {
                 }}
                 className="school-row-content reverse"
               >
-                <span className="school-row-step">{block.step}</span>
                 <h3>{block.title}</h3>
                 <p >{block.description}</p>
               </div>
