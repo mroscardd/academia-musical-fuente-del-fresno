@@ -1,4 +1,5 @@
 import './hero.css'
+import heroVideo from '../../src/assets/heroBackGround/video.mp4';
 
 export function Hero() {
     return (
@@ -13,7 +14,7 @@ export function Hero() {
                     preload="auto"
                     className="hero-video-bg"
                 >
-                    <source src="../../src/assets/heroBackGround/video.mp4" type="video/mp4" />
+                    <source src={heroVideo} type="video/mp4" />
                 </video>
             </div>
 
