@@ -27,6 +27,8 @@ jobs:
       - name: Instalar y compilar Vite
         run: |
           npm ci --include=optional
+          ROLLDOWN_VER=$(node -p "require('./FresnoMusicalFront/node_modules/rolldown/package.json').version")
+          npm install --no-save "@rolldown/binding-linux-x64-gnu@${ROLLDOWN_VER}"
           npm run build --workspace=FresnoMusicalFront
 
       - name: Configurar Pages
