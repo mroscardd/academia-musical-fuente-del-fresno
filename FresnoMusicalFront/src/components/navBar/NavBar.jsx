@@ -75,7 +75,7 @@ export function NavBar() {
     return (
         <header className={isScrolled || isVisible? 'main-header scrolled' : 'main-header'} id="navbar">
             <div className="container navbar-container">
-                <a href="/" className="logo">
+                <a href={import.meta.env.BASE_URL} className="logo">
                     <div className="logo-container">
                         <img className="logo1"src={logo1} alt="logotipo academia fuente del fresno" />
                         <div className="logo2-wrapper">
