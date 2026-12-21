@@ -1,5 +1,5 @@
 import './hero.css'
-import heroVideo from '../../src/assets/heroBackGround/video.mp4';
+import heroVideo from '../../assets/heroBackGround/video.mp4';
 
 export function Hero() {
     return (
