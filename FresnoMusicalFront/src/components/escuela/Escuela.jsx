@@ -9,7 +9,7 @@ const SCHOOL_BLOCKS = [
   {
     id: 'iniciacion',
     step: '01',
-    title: 'Iniciación desde los 4 años',
+    title: 'Aprendiendo desde la base',
     description:
       'Los más pequeños descubren el ritmo, el oído y el movimiento a través del juego, la escucha activa y actividades participativas pensadas para despertar su curiosidad musical de forma natural y sin presiones.',
     image: ejemplo1,
@@ -19,17 +19,17 @@ const SCHOOL_BLOCKS = [
   {
     id: 'instrumento-abrsm',
     step: '02',
-    title: 'Instrumento a tu ritmo y ABRSM',
+    title: 'Toca un instrumento a tu ritmo',
     description:
-      'Trabajamos en horario de tarde con clases adaptadas a cada edad y nivel, tanto para quienes empiezan desde cero como para quienes desean preparar exámenes oficiales ABRSM con un itinerario claro y motivador.',
+      'Clases adaptadas a cada edad y nivel, tanto para quienes empiezan desde cero como para quienes desean preparar exámenes oficiales ABRSM con un itinerario claro y motivador.',
     image: ejemplo2,
-    alt: 'Clase de instrumento y preparación ABRSM',
+    alt: 'Clase de instrumento',
     reversed: true,
   },
   {
     id: 'combos',
     step: '03',
-    title: 'Combos y música compartida',
+    title: 'Toca en grupo y diviértete',
     description:
       'La música cobra aún más sentido al compartirla. En los grupos combo los alumnos aprenden a escuchar, mantener el pulso común y construir repertorio juntos en un ambiente cercano y colaborativo.',
     image: ejemplo3,
