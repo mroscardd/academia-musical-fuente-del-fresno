@@ -29,9 +29,6 @@ jobs:
       - name: Instalar y compilar Vite
         working-directory: ./FresnoMusicalFront
         run: |
-          - name: Compilar proyecto
-        working-directory: FresnoMusicalFront
-        run: |
           rm -rf node_modules package-lock.json
           npm install --no-audit --no-fund
           npm run build
